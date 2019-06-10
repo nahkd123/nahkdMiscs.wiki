@@ -1,0 +1,1 @@
+Electricity are the most important thing when come in developing your home base. Without it, you can't automate resource gathering, as well as better and stronger weapons/tools.
